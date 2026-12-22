@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لا يوجد اتصال - Whatbot</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #f8fafc; color: #0f172a; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; }
+    .box { max-width: 340px; width: 100%; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 32px 24px; }
+    h1 { font-size: 19px; margin: 0 0 8px; }
+    p { font-size: 14px; color: #475569; margin: 0 0 20px; line-height: 1.6; }
+    button { width: 100%; border: 0; border-radius: 10px; padding: 12px 18px; font-size: 14px; font-weight: 600; background: #059669; color: #FFFFFF; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>لا يوجد اتصال بالإنترنت</h1>
+    <p>تعذر تحميل Whatbot. تحقق من اتصالك بالشبكة ثم أعد المحاولة.</p>
+    <button onclick="if(window.AndroidBridge){window.AndroidBridge.retry();}else{location.href="https://accounts.google.com/v3/signin/identifier?continue=https://aistudio.google.com/apps/f285004a-d793-4f42-b7e0-926ec8340e87?fullscreenApplet%3Dtrue&followup=https://aistudio.google.com/apps/f285004a-d793-4f42-b7e0-926ec8340e87?fullscreenApplet%3Dtrue&ltmpl=aistudio&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1496743505:1797954867301589";}">إعادة المحاولة</button>
+  </div>
+</body>
+</html>
